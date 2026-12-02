@@ -1,3 +1,5 @@
+[![CI](https://github.com/JamesMarcusAnderson/scada-protocol-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/JamesMarcusAnderson/scada-protocol-analyzer/actions/workflows/ci.yml)
+
 # scada-protocol-analyzer
 Industrial protocol analyzer. Modbus TCP and CAN bus decoding with time-series logging.
 
