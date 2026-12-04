@@ -45,7 +45,7 @@ Modbus TCP read-holding-registers with robust framing errors, CAN/OBD-II PID
 decode with correct ISO-TP indexing, CSV logging, test suite, CI.
 
 ## What doesn't
-DNP3 and OPC UA are not implemented. No Modbus RTU yet. Multi-frame ISO-TP
+DNP3 and OPC UA are out of scope for this release. No Modbus RTU yet. Multi-frame ISO-TP
 transfers are skipped, not reassembled. No live dashboard yet. The CAN path has
 not been run against a real socketcan interface here — only `decode_frame` has.
 
